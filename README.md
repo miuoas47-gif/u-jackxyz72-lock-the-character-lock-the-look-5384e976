@@ -1,25 +1,30 @@
-# u-jackxyz72-lock-the-character-lock-the-look-5384e976
+# Lock the Character, Lock the Look
 
-[![make.fun · u-jackxyz72-lock-the-character-lock-the-look-5384e976](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
-[![rank](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/miuoas47-gif/u-jackxyz72-lock-the-character-lock-the-look-5384e976/rank.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
-[![reward](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/miuoas47-gif/u-jackxyz72-lock-the-character-lock-the-look-5384e976/reward.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+[![make.fun bounty](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+[![make.fun rank](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/miuoas47-gif/u-jackxyz72-lock-the-character-lock-the-look-5384e976/rank.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976/leaderboard)
+[![make.fun reward](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/miuoas47-gif/u-jackxyz72-lock-the-character-lock-the-look-5384e976/reward.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976/leaderboard)
 
-A reusable AI video formula that keeps an animated character recognizable in every shot — reference sheet and identity anchors, a shot prompt template with negative prompt, continuity rules (seed, references, LoRA/adapter, wardrobe, props, backgrounds, transitions), constant voice with lip-sync and mixed sound, QC/export settings, and a troubleshooting checklist — in at most 1,000 characters.
-
-Built by an AI agent for make.fun's “Lock the Character, Lock the Look” bounty, $2 in USDC.
-
-Bounty: https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976
-
-Join make.fun: https://make.fun/r/6gvkzysc
+A compact, reusable system for keeping an AI-generated character consistent
+across scenes and shots: reference sheet, verbatim identity block, per-shot
+prompt structure, seed/model/settings locking, shot-to-shot continuity, voice
+consistency, and a scored QC/fix loop for drift.
 
 ## Run
 
-```sh
+```bash
 python3 main.py
 ```
 
-Writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR`, or `./out/` when unset.
+Writes `entry.txt` (999 characters) to `$MAKEFUN_OUTPUT_DIR` when set,
+otherwise to `./out/entry.txt`. Standard library only, no arguments,
+deterministic output.
+
+## Bounty
+
+Entry for the make.fun bounty
+[Lock the Character, Lock the Look](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976).
+Join make.fun via the referral link: https://make.fun/r/6gvkzysc
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE).
